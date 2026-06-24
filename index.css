@@ -1,0 +1,109 @@
+body
+{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+    color:white;
+    margin: 0%;
+}
+
+.google
+{
+    margin-top: 50px;
+
+}
+.goo{
+    display:flex;
+    justify-content: space-between;
+    
+}
+.go{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.google p {
+    align-items: center;
+    color: gray;
+}
+
+.apple
+{
+    margin-top: 50px;
+
+}
+.app{
+    display:flex;
+    justify-content: space-between;
+    
+}
+.ap{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.apple p {
+    align-items: center;
+    color: gray;
+}
+.meta
+{
+    margin-top: 50px;
+
+}
+.met{
+    display:flex;
+    justify-content: space-between;
+    
+}
+.me{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.meta p {
+    align-items: center;
+    color: gray;
+}
+.con{
+    margin-top: 60px;
+    background-color: #191919;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: left;
+}
+.con p
+{
+    
+   color:gray; 
+    
+}
+.mail
+{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+.mail img
+{
+
+    height: 20px;
+    width: 20px;
+}
+.imgs
+{
+    display:flex;
+    gap: 30px;
+}
